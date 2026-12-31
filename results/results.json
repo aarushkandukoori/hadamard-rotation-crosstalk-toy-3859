@@ -1,0 +1,14 @@
+{
+  "setup": "d=128, alpha=1.0",
+  "reff_ref": 18.0308,
+  "limit_ref": 0.8591,
+  "off_raw_aligned": 0.0364,
+  "off_rot_aligned": 0.8586,
+  "off_rot_generic": 0.8481,
+  "off_rot_sampled": 0.8604,
+  "cv_raw_aligned": 2.4167,
+  "cv_rot_aligned": 0.0636,
+  "cv_rot_generic": 0.2789,
+  "cv_formula": 0.3063,
+  "limit_violations": 0
+}
